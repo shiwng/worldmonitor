@@ -4,6 +4,10 @@ All notable changes to World Monitor are documented here.
 
 ## [Unreleased]
 
+### Fixed
+
+- Critical and High tags are readable on light pages of the brief magazine.
+
 ## [2.11.12] - 2026-12-27
 
 ### Added
